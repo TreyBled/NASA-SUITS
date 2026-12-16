@@ -1,0 +1,23 @@
+LUNAR REGOLITH SURFACE MATERIAL — UNITY
+
+Texture maps (1024 x 1024 PNG)
+- Lunar_Albedo.png: base color / albedo
+- Lunar_Normal.png: subtle tangent-space normal detail (set Texture Type = Normal map in Unity)
+- Lunar_Height.png: grayscale micro-relief map (optional; use with a shader that supports parallax/height mapping)
+- Lunar_Roughness.png: grayscale roughness data (Unity Lit shaders use Smoothness, the inverse convention)
+
+URP / HDRP setup
+1. Create a Material named M_Lunar_Regolith.
+2. Shader: Universal Render Pipeline/Lit (URP), HDRP/Lit, or Standard (Built-in).
+3. Base Map / Albedo: Lunar_Albedo.png.
+4. Normal Map: Lunar_Normal.png. In the texture import settings, set Texture Type to Normal map, click Apply, then assign it to the Normal Map slot.
+5. Metallic: 0.
+6. Smoothness: low, about 0.12–0.22. For URP/Lit, smoothness is usually a material slider. If using the roughness map in a custom shader, invert roughness to get smoothness.
+7. Optional: use Lunar_Height.png in a shader with parallax/height support; start with a low height amount.
+8. Apply the material to the Lunar_Landscape_160m mesh.
+
+Notes
+- This is a stylized-realistic lunar regolith texture set, not scanned NASA data.
+- The landscape mesh already supplies large-scale craters. These maps add smaller-scale mottling and grain.
+- The texture maps tile; check UV scale in Unity and adjust tiling for your desired grain size.
+- For better terrain coverage, use tiling such as 4 x 4 or 6 x 6 depending on UV mapping.

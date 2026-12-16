@@ -1,0 +1,591 @@
+{
+  "context": {
+    "projectPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Packages",
+    "unityVersion": "6000.4.6f1"
+  },
+  "inputs": [
+    "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Packages/manifest.json",
+    "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Packages/packages-lock.json",
+    "/Volumes/EasyStore1 1/Unity/Hub/Editor/6000.4.6f1/Unity.app/Contents/Resources/PackageManager/BuiltInPackages/BuiltInPackagesCombined.sha1"
+  ],
+  "outputs": {
+    "com.unity.2d.animation@14.0.3": {
+      "name": "com.unity.2d.animation",
+      "displayName": "2D Animation",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.2d.animation@a6f2f1d22eb5",
+      "fingerprint": "a6f2f1d22eb58f97dd6f3c2155404815c5a2bf26",
+      "editorCompatibility": "6000.4.0a4",
+      "version": "14.0.3",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.2d.aseprite@4.0.1": {
+      "name": "com.unity.2d.aseprite",
+      "displayName": "2D Aseprite Importer",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.2d.aseprite@151b68d46c40",
+      "fingerprint": "151b68d46c4040639cc917c030eec74270029275",
+      "editorCompatibility": "6000.4.0a4",
+      "version": "4.0.1",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.2d.psdimporter@13.0.2": {
+      "name": "com.unity.2d.psdimporter",
+      "displayName": "2D PSD Importer",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.2d.psdimporter@11a0e04e0561",
+      "fingerprint": "11a0e04e0561e872deef54a772d616a87d9a30bd",
+      "editorCompatibility": "6000.4.0a4",
+      "version": "13.0.2",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.2d.sprite@1.0.0": {
+      "name": "com.unity.2d.sprite",
+      "displayName": "2D Sprite",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.2d.sprite@929df5adbb1f",
+      "fingerprint": "929df5adbb1fa0f2e55b55a7cfb69bde65a57b7d",
+      "editorCompatibility": "2019.2.0a1",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.2d.spriteshape@14.0.1": {
+      "name": "com.unity.2d.spriteshape",
+      "displayName": "2D SpriteShape",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.2d.spriteshape@da3647ffbbd7",
+      "fingerprint": "da3647ffbbd720e49fdad337105d014d0ef7ac3e",
+      "editorCompatibility": "6000.4.0a4",
+      "version": "14.0.1",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.2d.tilemap@1.0.0": {
+      "name": "com.unity.2d.tilemap",
+      "displayName": "2D Tilemap Editor",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.2d.tilemap@c457c5249013",
+      "fingerprint": "c457c5249013beed66a11f777c91a4fb12142f14",
+      "editorCompatibility": "2019.2.0a1",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.2d.tilemap.extras@7.0.1": {
+      "name": "com.unity.2d.tilemap.extras",
+      "displayName": "2D Tilemap Extras",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.2d.tilemap.extras@66df903b3633",
+      "fingerprint": "66df903b36331a8612aa7ab7f78c80f5d5de086a",
+      "editorCompatibility": "6000.4.0a1",
+      "version": "7.0.1",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.2d.tooling@2.0.1": {
+      "name": "com.unity.2d.tooling",
+      "displayName": "2D Tooling",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.2d.tooling@baa4133dcff2",
+      "fingerprint": "baa4133dcff250a359748b59a534fd6575b25a8a",
+      "editorCompatibility": "6000.4.0a4",
+      "version": "2.0.1",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.collab-proxy@2.12.4": {
+      "name": "com.unity.collab-proxy",
+      "displayName": "Unity Version Control",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.collab-proxy@0b1559bcd34e",
+      "fingerprint": "0b1559bcd34e3fee21f770e54e68e58e80eae214",
+      "editorCompatibility": "2021.3.0f1",
+      "version": "2.12.4",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.ide.rider@3.0.39": {
+      "name": "com.unity.ide.rider",
+      "displayName": "JetBrains Rider Editor",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.ide.rider@4504839d03f7",
+      "fingerprint": "4504839d03f7a5a4495357084a0ffd6e439892cf",
+      "editorCompatibility": "2021.3.0a1",
+      "version": "3.0.39",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.ide.visualstudio@2.0.27": {
+      "name": "com.unity.ide.visualstudio",
+      "displayName": "Visual Studio Editor",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.ide.visualstudio@dc1ddd4f09b6",
+      "fingerprint": "dc1ddd4f09b68a99b5dc00185f3b7551294e28a7",
+      "editorCompatibility": "2021.3.0a1",
+      "version": "2.0.27",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.inputsystem@1.19.0": {
+      "name": "com.unity.inputsystem",
+      "displayName": "Input System",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.inputsystem@21a28c3a6c83",
+      "fingerprint": "21a28c3a6c83903a93cf15d7d0714b773c50fdf6",
+      "editorCompatibility": "2022.3.0a1",
+      "version": "1.19.0",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.multiplayer.center@1.0.1": {
+      "name": "com.unity.multiplayer.center",
+      "displayName": "Multiplayer Center",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.multiplayer.center@f01f4ba8d00a",
+      "fingerprint": "f01f4ba8d00afa4e957bddf0fcd1612a564401ff",
+      "editorCompatibility": "6000.0.0a1",
+      "version": "1.0.1",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.render-pipelines.universal@17.4.0": {
+      "name": "com.unity.render-pipelines.universal",
+      "displayName": "Universal Render Pipeline",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.render-pipelines.universal@0d0659f1368d",
+      "fingerprint": "0d0659f1368dd6e62a5cc10c2104b816b7a49ac2",
+      "editorCompatibility": "6000.4.0a1",
+      "version": "17.4.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.test-framework@1.6.0": {
+      "name": "com.unity.test-framework",
+      "displayName": "Test Framework",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.test-framework@76560ee600cb",
+      "fingerprint": "76560ee600cb07c29e08760be4a5c75da65a9d9e",
+      "editorCompatibility": "6000.0.44f1",
+      "version": "1.6.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.timeline@1.8.12": {
+      "name": "com.unity.timeline",
+      "displayName": "Timeline",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.timeline@8cd8509afae5",
+      "fingerprint": "8cd8509afae5d2655af4657a214db1b563c28425",
+      "editorCompatibility": "2022.3.0a1",
+      "version": "1.8.12",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.ugui@2.0.0": {
+      "name": "com.unity.ugui",
+      "displayName": "uGUI",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.ugui@473409526770",
+      "fingerprint": "4734095267703adfe702ca5b6f09e53e9fbb6c83",
+      "editorCompatibility": "2019.2.0a1",
+      "version": "2.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.visualscripting@1.9.11": {
+      "name": "com.unity.visualscripting",
+      "displayName": "Visual Scripting",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.visualscripting@8bed5ad90189",
+      "fingerprint": "8bed5ad901895f10b7d0e524c4738cab14cef692",
+      "editorCompatibility": "2021.3.0a1",
+      "version": "1.9.11",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.modules.accessibility@1.0.0": {
+      "name": "com.unity.modules.accessibility",
+      "displayName": "Accessibility",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.accessibility",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.adaptiveperformance@1.0.0": {
+      "name": "com.unity.modules.adaptiveperformance",
+      "displayName": "Adaptive Performance",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.adaptiveperformance",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.ai@1.0.0": {
+      "name": "com.unity.modules.ai",
+      "displayName": "AI",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.ai",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.androidjni@1.0.0": {
+      "name": "com.unity.modules.androidjni",
+      "displayName": "Android JNI",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.androidjni",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.animation@1.0.0": {
+      "name": "com.unity.modules.animation",
+      "displayName": "Animation",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.animation",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.assetbundle@1.0.0": {
+      "name": "com.unity.modules.assetbundle",
+      "displayName": "Asset Bundle",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.assetbundle",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.audio@1.0.0": {
+      "name": "com.unity.modules.audio",
+      "displayName": "Audio",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.audio",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.cloth@1.0.0": {
+      "name": "com.unity.modules.cloth",
+      "displayName": "Cloth",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.cloth",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.director@1.0.0": {
+      "name": "com.unity.modules.director",
+      "displayName": "Director",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.director",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.imageconversion@1.0.0": {
+      "name": "com.unity.modules.imageconversion",
+      "displayName": "Image Conversion",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.imageconversion",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.imgui@1.0.0": {
+      "name": "com.unity.modules.imgui",
+      "displayName": "IMGUI",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.imgui",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.jsonserialize@1.0.0": {
+      "name": "com.unity.modules.jsonserialize",
+      "displayName": "JSONSerialize",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.jsonserialize",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.particlesystem@1.0.0": {
+      "name": "com.unity.modules.particlesystem",
+      "displayName": "Particle System",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.particlesystem",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.physics@1.0.0": {
+      "name": "com.unity.modules.physics",
+      "displayName": "Physics",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.physics",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.physics2d@1.0.0": {
+      "name": "com.unity.modules.physics2d",
+      "displayName": "Physics 2D",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.physics2d",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.screencapture@1.0.0": {
+      "name": "com.unity.modules.screencapture",
+      "displayName": "Screen Capture",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.screencapture",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.terrain@1.0.0": {
+      "name": "com.unity.modules.terrain",
+      "displayName": "Terrain",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.terrain",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.terrainphysics@1.0.0": {
+      "name": "com.unity.modules.terrainphysics",
+      "displayName": "Terrain Physics",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.terrainphysics",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.tilemap@1.0.0": {
+      "name": "com.unity.modules.tilemap",
+      "displayName": "Tilemap",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.tilemap",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.ui@1.0.0": {
+      "name": "com.unity.modules.ui",
+      "displayName": "UI",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.ui",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.uielements@1.0.0": {
+      "name": "com.unity.modules.uielements",
+      "displayName": "UIElements",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.uielements",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.umbra@1.0.0": {
+      "name": "com.unity.modules.umbra",
+      "displayName": "Umbra",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.umbra",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.unityanalytics@1.0.0": {
+      "name": "com.unity.modules.unityanalytics",
+      "displayName": "Unity Analytics",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.unityanalytics",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.unitywebrequest@1.0.0": {
+      "name": "com.unity.modules.unitywebrequest",
+      "displayName": "Unity Web Request",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.unitywebrequest",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.unitywebrequestassetbundle@1.0.0": {
+      "name": "com.unity.modules.unitywebrequestassetbundle",
+      "displayName": "Unity Web Request Asset Bundle",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.unitywebrequestassetbundle",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.unitywebrequestaudio@1.0.0": {
+      "name": "com.unity.modules.unitywebrequestaudio",
+      "displayName": "Unity Web Request Audio",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.unitywebrequestaudio",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.unitywebrequesttexture@1.0.0": {
+      "name": "com.unity.modules.unitywebrequesttexture",
+      "displayName": "Unity Web Request Texture",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.unitywebrequesttexture",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.unitywebrequestwww@1.0.0": {
+      "name": "com.unity.modules.unitywebrequestwww",
+      "displayName": "Unity Web Request WWW",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.unitywebrequestwww",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.vectorgraphics@1.0.0": {
+      "name": "com.unity.modules.vectorgraphics",
+      "displayName": "Vector Graphics",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.vectorgraphics",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.vehicles@1.0.0": {
+      "name": "com.unity.modules.vehicles",
+      "displayName": "Vehicles",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.vehicles",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.video@1.0.0": {
+      "name": "com.unity.modules.video",
+      "displayName": "Video",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.video",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.vr@1.0.0": {
+      "name": "com.unity.modules.vr",
+      "displayName": "VR",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.vr",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.wind@1.0.0": {
+      "name": "com.unity.modules.wind",
+      "displayName": "Wind",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.wind",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.xr@1.0.0": {
+      "name": "com.unity.modules.xr",
+      "displayName": "XR",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.xr",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.subsystems@1.0.0": {
+      "name": "com.unity.modules.subsystems",
+      "displayName": "Subsystems",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.subsystems",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.hierarchycore@1.0.0": {
+      "name": "com.unity.modules.hierarchycore",
+      "displayName": "Hierarchy Core",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.modules.hierarchycore",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.ext.nunit@2.0.5": {
+      "name": "com.unity.ext.nunit",
+      "displayName": "Custom NUnit",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.ext.nunit@d8c07649098d",
+      "fingerprint": "d8c07649098d3936da4c8ab500960c1776b44592",
+      "editorCompatibility": "2019.4.0a1",
+      "version": "2.0.5",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.render-pipelines.core@17.4.0": {
+      "name": "com.unity.render-pipelines.core",
+      "displayName": "Scriptable Render Pipeline Core",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.render-pipelines.core@630143bbfe2b",
+      "fingerprint": "630143bbfe2b54ae87b7951c3d836fb1bbc60073",
+      "editorCompatibility": "6000.4.0a1",
+      "version": "17.4.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.shadergraph@17.4.0": {
+      "name": "com.unity.shadergraph",
+      "displayName": "Shader Graph",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.shadergraph@04a6ef07359e",
+      "fingerprint": "04a6ef07359eb81bd1479a6ec2a13e87a4024285",
+      "editorCompatibility": "6000.4.0a1",
+      "version": "17.4.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.render-pipelines.universal-config@17.4.0": {
+      "name": "com.unity.render-pipelines.universal-config",
+      "displayName": "Universal Render Pipeline Config",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.render-pipelines.universal-config@0db4263b9e6b",
+      "fingerprint": "0db4263b9e6bf7bab5fa0de676e2dc8228fd457d",
+      "editorCompatibility": "6000.4.0a1",
+      "version": "17.4.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.2d.common@13.0.1": {
+      "name": "com.unity.2d.common",
+      "displayName": "2D Common",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.2d.common@49d8bea2bff3",
+      "fingerprint": "49d8bea2bff38bcb90716a3a68cef631b6087562",
+      "editorCompatibility": "6000.4.0a4",
+      "version": "13.0.1",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.mathematics@1.3.3": {
+      "name": "com.unity.mathematics",
+      "displayName": "Mathematics",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.mathematics@19a9377c4ffa",
+      "fingerprint": "19a9377c4ffa59370edad3e6a34e4445529badde",
+      "editorCompatibility": "2021.3.0a1",
+      "version": "1.3.3",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.collections@6.4.0": {
+      "name": "com.unity.collections",
+      "displayName": "Collections",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.collections@65f499a3cc26",
+      "fingerprint": "65f499a3cc267c4deacd21ced88136fe8cbdfcb1",
+      "editorCompatibility": "6000.4.0a1",
+      "version": "6.4.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.searcher@4.9.4": {
+      "name": "com.unity.searcher",
+      "displayName": "Searcher",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.searcher@d45a78918735",
+      "fingerprint": "d45a78918735dd5b1de2247c6e3567c60aa24115",
+      "editorCompatibility": "2019.1.0a1",
+      "version": "4.9.4",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.burst@1.8.29": {
+      "name": "com.unity.burst",
+      "displayName": "Burst",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.burst@6bb9aca3ef38",
+      "fingerprint": "6bb9aca3ef382e98bd0c1e4ab5fc74380c16095f",
+      "editorCompatibility": "2022.3.0a1",
+      "version": "1.8.29",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.nuget.mono-cecil@1.11.6": {
+      "name": "com.unity.nuget.mono-cecil",
+      "displayName": "Mono Cecil",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.nuget.mono-cecil@ecb9724e46ff",
+      "fingerprint": "ecb9724e46fff855c46a4f37f0a3377a3cfffc06",
+      "editorCompatibility": "2019.4.0a1",
+      "version": "1.11.6",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.test-framework.performance@3.4.0": {
+      "name": "com.unity.test-framework.performance",
+      "displayName": "Performance testing API",
+      "resolvedPath": "/Users/treybledsoe/Documents/GitHub/NASA SUITS/ASTAR_Pathing/Library/PackageCache/com.unity.test-framework.performance@aa81a99c4a75",
+      "fingerprint": "aa81a99c4a7555f330ebbe4671ce42b8c93c2448",
+      "editorCompatibility": "2020.3.0a1",
+      "version": "3.4.0",
+      "source": "registry",
+      "testable": false
+    }
+  }
+}
